@@ -1,0 +1,35 @@
+name: Publish to NuGet
+
+on:
+  push:
+    tags:
+      - 'v*.*.*' # Triggers the workflow only when you push a version tag like v1.0.0
+
+jobs:
+  publish:
+    name: Build, Pack, & Publish
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write # Required for OIDC Trusted Publishing authentication
+      contents: read
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x' # Specify your target .NET version
+
+      - name: Restore Dependencies
+        run: dotnet restore
+
+      - name: Build Project
+        run: dotnet build --configuration Release --no-restore
+
+      - name: Pack NuGet Package
+        run: dotnet pack --configuration Release --no-restore --output ./nupkg
+
+      - name: Push to NuGet.org
+        run: dotnet nuget push "./nupkg/*.nupkg" --source https://nuget.org --use-lock-file

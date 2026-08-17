@@ -1,4 +1,7 @@
-﻿// <copyright file="MathM.cs" company="Neil McNeight">
+﻿You are an expert software engineer. Write a high‑level (full abstraction) math library in C# using System.Decimal and implemented for maximum compatibility across all versions of .NET (from .NET Framework 2.0 to .NET 11). Keep memory usage to a minimum, and the code should execute as fast as possible. Use both XML + inline comments with maximum detail (very verbose) explaining intent, safety considerations, and architectural rationale. Create a full test suite using xUnit. Perform a thread-safety review, performance optimization, and a security review. Please use Markdown for showing all of the files, and present an entire modern implementation in well‑organized components rather than a single giant file, and expand all code files fully and include benchmark and performance tests. Use the following file as a template for the library:
+
+```cs
+// <copyright file="MathM.cs" company="Neil McNeight">
 // Copyright © 2015-2019 Nathan P Jones.
 // Copyright © 2019 Neil McNeight. All rights reserved.
 // Licensed under the MIT license. See LICENSE file in the project root for
@@ -57,7 +60,7 @@ namespace McNeight
         /// the value of τ to 100 decimal places is
         /// 6.2831853071795864769252867665590057683943387987502116419498891846156328125724179972560696506842341359.
         /// </remarks>
-        public const decimal TAU = 6.2831853071795864769252867666m;
+        public const decimal Tau = 6.2831853071795864769252867666m;
 
         /// <summary>
         /// π/2 - in radians is equivalent to 90 degrees.
@@ -1380,3 +1383,62 @@ namespace McNeight
         }
     }
 }
+```
+
+Broken down by Gemini
+## Step 1: Use an Architectural Core Prompt
+
+First, establish the project structure, targeting limitations, and precision behaviors without asking for full function implementations.
+
+```
+You are an expert .NET systems engineer specializing in high-performance numerical computing. 
+We are building a multi-file, high-level math library using `System.Decimal` named `MathM` based on a template by Neil McNeight.
+
+Architectural Requirements:
+1. Target Compatibility: Must compile seamlessly from .NET Framework 2.0 through .NET 11.
+2. Dialect Constraints: Do NOT use modern C# features that break on older compilers (e.g., file-scoped namespaces, pattern matching switch expressions, records, init-only properties, expression-bodied methods on .NET 2.0 targets unless conditionally compiled, or Span<T>/ReadOnlySpan<T> without #if target checks).
+3. Conditional Inlining: Use `#if !NET20 && !NET35 && !NET40` blocks to safely apply `[MethodImpl(MethodImplOptions.AggressiveInlining)]`.
+4. State & Thread Safety: The library must be purely static and stateless. All arrays (like `roundPower10Decimal`) must be `readonly`.
+
+Generate the initial file layout structure and the core `MathM.Constants.cs` file containing the OEIS-verified definitions for E, PI, Tau, and the private masks (SignMask, ScaleMask, ScaleShift). Do not write any trig or log algorithms yet.
+```
+
+## Step 2: Use Incremental Implementation Prompts
+
+Once the structural foundation is built, request the algorithms by category. This prevents the LLM from outputting truncated placeholders like `// TODO: Implement rest`.
+
+```
+Context: We are implementing the core operations for the cross-version `MathM` library.
+Using Taylor series expansions, CORDIC, or high-precision polynomial approximations suitable for the 28-29 digit precision constraints of `System.Decimal`, write fully expanded implementations for:
+1. Trigonometric Functions: `Sin(decimal m)`, `Cos(decimal m)`, `Tan(decimal m)`
+2. Inverse Trig: `Asin(decimal m)`, `Acos(decimal m)`, `Atan(decimal m)`
+
+Constraints:
+- Do not use `double` or `float` casting as an intermediate lookup step; calculations must retain decimal precision.
+- Fully expand the loops and include highly detailed XML documentation explaining convergence criteria, safety thresholds, and structural performance optimizations.
+- Do not truncate code.
+```
+
+## Step 3: Use an Explicit Testing & Benchmarking Prompt
+
+Isolate your testing frameworks. Because xUnit behaves differently in .NET Framework 2.0/3.5 vs modern .NET, your test structure requires deliberate isolation.
+
+```
+Generate a comprehensive xUnit test suite file for the `MathM` library. 
+Include:
+1. Boundary Tests: `decimal.MinValue`, `decimal.MaxValue`, and handling of values near 0.
+2. Precision Verification: Compare results against the 28-digit OEIS constants to assert accuracy limits.
+3. Cross-Target Setup: Ensure the test file leverages multi-targeting syntax or uses standard conditional compiler directives so it can execute across old and new runtimes.
+
+Additionally, provide a separate BenchmarkDotNet file wrapped in modern `#if NET6_0_OR_GREATER` directives to measure execution speed and memory allocations on contemporary platforms.
+```
+
+## Critical Refinements for Your Template
+
+When building this library, keep these technical details in mind to ensure compatibility and optimization:
+
+* **Avoid Memory Allocations:** A mathematical library should ideally have zero heap allocations (0 bytes allocated per call). Ensure lookup tables are declared as `static readonly` arrays so they are allocated only once during type initialization, rather than inside method loops.
+
+* **Targeting .NET Framework 2.0:** Remember that features like `System.Linq`, `System.Threading.Tasks`, and advanced generic variance do not exist here natively. Keep algorithms rooted in basic loops, primitive manipulation, and explicitly-typed arrays.
+
+* **Bit-Level Manipulation:** To achieve maximum performance, manipulate fields by using decimal.GetBits(m). This lets you read the internal 128-bit structure (low, mid, high, and flags) across all versions of .NET safely without casting to slower numeric formats.

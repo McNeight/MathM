@@ -84,24 +84,10 @@ namespace McNeight
         /// Convergence threshold for Taylor series and iterative algorithms.
         /// Used to determine when successive terms or iterations cease to improve results.
         /// For System.Decimal with ~28-29 digit precision, convergence is achieved
-        /// when terms fall below 1e-30 relative to the accumulator.
-        /// </summary>
-        private const decimal ConvergenceThreshold = 1e-30m;
-
-        /// <summary>
-        /// Safety threshold to prevent stack overflow in recursive implementations.
-        /// Set to 1000 as an upper bound on meaningful iterations.
-        /// </summary>
-        private const int MaxIterations = 1000;
-
-        /// <summary>
-        /// Convergence threshold for Taylor series expansions.
-        /// Used to determine when additional terms cease to improve the result.
-        /// For System.Decimal with ~28-29 digit precision, convergence is achieved
         /// when the absolute value of a term falls below 1e-30 relative to the accumulator.
         /// This ensures we extract maximum precision without redundant iterations.
         /// </summary>
-        // private const decimal ConvergenceThreshold = 1e-30m;
+        private const decimal ConvergenceThreshold = 1e-30m;
 
         /// <summary>
         /// Safety threshold for preventing stack overflow in recursive implementations.
@@ -109,6 +95,6 @@ namespace McNeight
         /// this constant remains for potential future optimization paths or validation checks.
         /// Set to 1000 as an upper bound on meaningful iterations.
         /// </summary>
-        // private const int MaxIterations = 1000;
+        private const int MaxIterations = 1000;
     }
 }

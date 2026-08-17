@@ -1,0 +1,102 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: 1
+  DOTNET_SKIP_FIRST_TIME_EXPERIENCE: 1
+  NUGET_XMLDOC_MODE: skip
+
+jobs:
+  build-and-test:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - ubuntu-latest
+          - windows-latest
+          - macos-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install .NET SDKs
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            11.0.x
+
+      - name: Restore all targets on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          dotnet restore 'src\MathM\MathM.csproj'
+          dotnet restore 'src\MathM.Tests\MathM.Tests.csproj'
+
+      - name: Restore and build modern library targets on Unix
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          set -e
+          for framework in netstandard2.0 net8.0 net11.0; do
+            dotnet restore src/MathM/MathM.csproj -p:TargetFrameworks=$framework
+            dotnet build src/MathM/MathM.csproj --configuration Release --no-restore -p:GeneratePackageOnBuild=false -p:TargetFrameworks=$framework
+          done
+
+      - name: Build all targets on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          dotnet build 'src\MathM\MathM.csproj' --configuration Release --no-restore -p:GeneratePackageOnBuild=false
+          dotnet build 'src\MathM.Tests\MathM.Tests.csproj' --configuration Release --no-restore
+
+      - name: Compile .NET Standard test target on Unix
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          dotnet restore src/MathM.Tests/MathM.Tests.csproj -p:TargetFrameworks=netstandard2.0
+          dotnet build src/MathM.Tests/MathM.Tests.csproj --configuration Release --no-restore -p:TargetFrameworks=netstandard2.0
+
+      - name: Run .NET 8 tests
+        shell: pwsh
+        run: |
+          dotnet restore 'src/MathM.Tests/MathM.Tests.csproj' -p:TargetFrameworks=net8.0
+          dotnet build 'src/MathM.Tests/MathM.Tests.csproj' --configuration Release --no-restore -p:TargetFrameworks=net8.0
+          dotnet test src/MathM.Tests/MathM.Tests.csproj --configuration Release --framework net8.0 --no-build --no-restore -p:TargetFrameworks=net8.0 --logger "trx;LogFileName=mathm.net8.trx" --results-directory TestResults/net8
+
+      - name: Run .NET 11 tests
+        shell: pwsh
+        run: |
+          dotnet restore 'src/MathM.Tests/MathM.Tests.csproj' -p:TargetFrameworks=net11.0
+          dotnet build 'src/MathM.Tests/MathM.Tests.csproj' --configuration Release --no-restore -p:TargetFrameworks=net11.0
+          dotnet test src/MathM.Tests/MathM.Tests.csproj --configuration Release --framework net11.0 --no-build --no-restore -p:TargetFrameworks=net11.0 --logger "trx;LogFileName=mathm.net11.trx" --results-directory TestResults/net11
+
+      - name: Run .NET Framework 4.5 tests
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          dotnet restore 'src\MathM.Tests\MathM.Tests.csproj' -p:TargetFrameworks=net45
+          dotnet build 'src\MathM.Tests\MathM.Tests.csproj' --configuration Release --no-restore -p:TargetFrameworks=net45
+          dotnet test 'src\MathM.Tests\MathM.Tests.csproj' --configuration Release --framework net45 --no-build --no-restore -p:TargetFrameworks=net45 --logger "trx;LogFileName=mathm.net45.trx" --results-directory TestResults\net45
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-${{ matrix.os }}
+          path: TestResults/**/*.trx
+          if-no-files-found: warn

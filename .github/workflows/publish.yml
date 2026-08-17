@@ -1,35 +1,89 @@
-name: Publish to NuGet
+name: Publish to NuGet.org
 
 on:
   push:
     tags:
-      - 'v*.*.*' # Triggers the workflow only when you push a version tag like v1.0.0
+      - 'v*'
+
+permissions:
+  contents: read
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: 1
+  DOTNET_SKIP_FIRST_TIME_EXPERIENCE: 1
+  NUGET_XMLDOC_MODE: skip
 
 jobs:
   publish:
-    name: Build, Pack, & Publish
-    runs-on: ubuntu-latest
-    permissions:
-      id-token: write # Required for OIDC Trusted Publishing authentication
-      contents: read
+    name: Build, pack, and publish
+    runs-on: windows-latest
 
     steps:
-      - name: Checkout Code
+      - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Setup .NET SDK
+      - name: Install .NET SDKs
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '8.0.x' # Specify your target .NET version
+          dotnet-version: |
+            8.0.x
+            11.0.x
 
-      - name: Restore Dependencies
-        run: dotnet restore
+      - name: Validate semantic version tag
+        shell: pwsh
+        run: |
+          $tag = '${{ github.ref_name }}'
+          if ($tag -notmatch '^v(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$') {
+            throw "The tag '$tag' is not a semantic version prefixed with 'v'."
+          }
 
-      - name: Build Project
-        run: dotnet build --configuration Release --no-restore
+          "PACKAGE_VERSION=$($tag.Substring(1))" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
 
-      - name: Pack NuGet Package
-        run: dotnet pack --configuration Release --no-restore --output ./nupkg
+      - name: Restore all library targets
+        shell: pwsh
+        run: |
+          dotnet restore 'src\MathM\MathM.csproj'
+          if ($LASTEXITCODE -ne 0) {
+            exit $LASTEXITCODE
+          }
 
-      - name: Push to NuGet.org
-        run: dotnet nuget push "./nupkg/*.nupkg" --source https://nuget.org --use-lock-file
+      - name: Build all library targets
+        shell: pwsh
+        run: |
+          dotnet build 'src\MathM\MathM.csproj' --configuration Release --no-restore -p:GeneratePackageOnBuild=false
+          if ($LASTEXITCODE -ne 0) {
+            exit $LASTEXITCODE
+          }
+
+      - name: Pack the NuGet package
+        shell: pwsh
+        run: |
+          dotnet pack 'src\MathM\MathM.csproj' --configuration Release --no-build --no-restore -p:GeneratePackageOnBuild=false -p:Version="$env:PACKAGE_VERSION" --output 'artifacts\packages'
+          if ($LASTEXITCODE -ne 0) {
+            exit $LASTEXITCODE
+          }
+
+      - name: Publish package to NuGet.org
+        shell: pwsh
+        env:
+          NUGET_API_KEY: ${{ secrets.NUGET_API_KEY }}
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:NUGET_API_KEY)) {
+            throw 'The NUGET_API_KEY repository secret is required to publish packages.'
+          }
+
+          $packages = Get-ChildItem -Path 'artifacts\packages' -Filter '*.nupkg' |
+            Where-Object { $_.Name -notlike '*.snupkg' }
+
+          if ($packages.Count -eq 0) {
+            throw 'No NuGet package was produced.'
+          }
+
+          foreach ($package in $packages) {
+            dotnet nuget push $package.FullName --api-key $env:NUGET_API_KEY --source 'https://api.nuget.org/v3/index.json' --skip-duplicate
+            if ($LASTEXITCODE -ne 0) {
+              exit $LASTEXITCODE
+            }
+          }

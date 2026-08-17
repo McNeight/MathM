@@ -13,7 +13,7 @@
     <Copyright>Copyright © 2015-2019 Nathan P Jones. Copyright © 2019-2026 Neil McNeight.</Copyright>
     <PackageLicenseFile />
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <PackageProjectUrl>https://github.com/McNeight/MathM</PackageProjectUrl>
+    <PackageProjectUrl>https://mcneight.github.io/MathM</PackageProjectUrl>
     <RepositoryUrl>https://github.com/McNeight/MathM.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>c# decimal math mathf mathm geometry trigonometry abs acos acosh asin atan atan2 atanh cbrt ceiling cos cosh exp floor ieeeremainder log log10
@@ -23,24 +23,5 @@
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Version>2.0.0</Version>
   </PropertyGroup>
-
-  <ItemGroup>
-    <Compile Remove="obj\**" />
-    <EmbeddedResource Remove="obj\**" />
-    <None Remove="obj\**" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Remove="docfx.json" />
-    <None Remove="log.txt" />
-  </ItemGroup>
-
-
-  <ItemGroup>
-    <PackageReference Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|netstandard1.0|AnyCPU'" Include="docfx.console" Version="2.45.1">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-  </ItemGroup>
 
 </Project>

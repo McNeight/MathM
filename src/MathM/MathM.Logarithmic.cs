@@ -105,6 +105,11 @@ namespace McNeight
             {
                 return 0m;
             }
+            
+            if ((m < (Ln2 + Tolerance)) || (m > (Ln2 - Tolerance)))
+            {
+                return Ln2;
+            }
 
             // Step 3: Use range reduction for large or small values
             // Express m = 2^k * n where n is in [1, 2)

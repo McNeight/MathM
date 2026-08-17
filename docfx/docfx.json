@@ -1,24 +1,26 @@
 {
+  "$schema": "https://raw.githubusercontent.com/dotnet/docfx/main/schemas/docfx.schema.json",
   "metadata": [
     {
       "src": [
         {
+          "src": "..",
           "files": [
-            "src/MathM.csproj"
+            "src/MathM/MathM.csproj"
           ],
           "exclude": [
             "**/bin/**",
             "**/obj/**"
-          ],
-          "src": ".."
+          ]
         }
       ],
       "dest": "api",
       "properties": {
+        "Configuration": "Release",
         "TargetFramework": "netstandard1.0"
       },
-      "disableGitFeatures": false,
-      "disableDefaultFilter": false
+      "disableDefaultFilter": false,
+      "disableGitFeatures": false
     }
   ],
   "build": {
@@ -33,8 +35,8 @@
         "files": [
           "articles/**.md",
           "articles/**/toc.yml",
-          "toc.yml",
-          "*.md"
+          "index.md",
+          "toc.yml"
         ]
       }
     ],
@@ -45,25 +47,20 @@
         ]
       }
     ],
-    "overwrite": [
-      {
-        "files": [
-          "apidoc/**.md"
-        ],
-        "exclude": [
-          "obj/**"
-        ]
-      }
-    ],
     "dest": "../docs",
-    "globalMetadataFiles": [],
-    "fileMetadataFiles": [],
+    "globalMetadata": {
+      "_appTitle": "MathM",
+      "_appFooter": "MathM is distributed under the MIT License.",
+      "_enableSearch": true
+    },
     "template": [
-      "default"
+      "default",
+      "modern"
     ],
-    "postProcessors": [],
+    "xref": [
+      "https://xref.docs.microsoft.com/query?uid={uid}"
+    ],
     "markdownEngineName": "markdig",
-    "noLangKeyword": false,
     "keepFileLink": false,
     "cleanupCacheHistory": true,
     "disableGitFeatures": false

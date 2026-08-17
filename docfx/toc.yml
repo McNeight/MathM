@@ -1,5 +1,7 @@
-- name: Articles
+- name: Home
+  href: index.md
+- name: Guides
   href: articles/
-- name: API Documentation
+- name: API reference
   href: api/
   homepage: api/index.md

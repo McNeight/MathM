@@ -14,11 +14,14 @@ references:
   fullName: McNeight.MathM
   nameWithType: MathM
 - uid: McNeight.MathM.Abs(System.Decimal)
-  name: Abs(Decimal)
+  name: Abs(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Abs_System_Decimal_
   commentId: M:McNeight.MathM.Abs(System.Decimal)
-  fullName: McNeight.MathM.Abs(System.Decimal)
-  nameWithType: MathM.Abs(Decimal)
+  name.vb: Abs(Decimal)
+  fullName: McNeight.MathM.Abs(decimal)
+  fullName.vb: McNeight.MathM.Abs(Decimal)
+  nameWithType: MathM.Abs(decimal)
+  nameWithType.vb: MathM.Abs(Decimal)
 - uid: McNeight.MathM.Abs*
   name: Abs
   href: api/McNeight.MathM.html#McNeight_MathM_Abs_
@@ -27,11 +30,14 @@ references:
   fullName: McNeight.MathM.Abs
   nameWithType: MathM.Abs
 - uid: McNeight.MathM.Acos(System.Decimal)
-  name: Acos(Decimal)
+  name: Acos(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Acos_System_Decimal_
   commentId: M:McNeight.MathM.Acos(System.Decimal)
-  fullName: McNeight.MathM.Acos(System.Decimal)
-  nameWithType: MathM.Acos(Decimal)
+  name.vb: Acos(Decimal)
+  fullName: McNeight.MathM.Acos(decimal)
+  fullName.vb: McNeight.MathM.Acos(Decimal)
+  nameWithType: MathM.Acos(decimal)
+  nameWithType.vb: MathM.Acos(Decimal)
 - uid: McNeight.MathM.Acos*
   name: Acos
   href: api/McNeight.MathM.html#McNeight_MathM_Acos_
@@ -39,25 +45,15 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Acos
   nameWithType: MathM.Acos
-- uid: McNeight.MathM.Acosh(System.Decimal)
-  name: Acosh(Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_Acosh_System_Decimal_
-  commentId: M:McNeight.MathM.Acosh(System.Decimal)
-  fullName: McNeight.MathM.Acosh(System.Decimal)
-  nameWithType: MathM.Acosh(Decimal)
-- uid: McNeight.MathM.Acosh*
-  name: Acosh
-  href: api/McNeight.MathM.html#McNeight_MathM_Acosh_
-  commentId: Overload:McNeight.MathM.Acosh
-  isSpec: "True"
-  fullName: McNeight.MathM.Acosh
-  nameWithType: MathM.Acosh
 - uid: McNeight.MathM.Asin(System.Decimal)
-  name: Asin(Decimal)
+  name: Asin(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Asin_System_Decimal_
   commentId: M:McNeight.MathM.Asin(System.Decimal)
-  fullName: McNeight.MathM.Asin(System.Decimal)
-  nameWithType: MathM.Asin(Decimal)
+  name.vb: Asin(Decimal)
+  fullName: McNeight.MathM.Asin(decimal)
+  fullName.vb: McNeight.MathM.Asin(Decimal)
+  nameWithType: MathM.Asin(decimal)
+  nameWithType.vb: MathM.Asin(Decimal)
 - uid: McNeight.MathM.Asin*
   name: Asin
   href: api/McNeight.MathM.html#McNeight_MathM_Asin_
@@ -65,25 +61,15 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Asin
   nameWithType: MathM.Asin
-- uid: McNeight.MathM.Asinh(System.Decimal)
-  name: Asinh(Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_Asinh_System_Decimal_
-  commentId: M:McNeight.MathM.Asinh(System.Decimal)
-  fullName: McNeight.MathM.Asinh(System.Decimal)
-  nameWithType: MathM.Asinh(Decimal)
-- uid: McNeight.MathM.Asinh*
-  name: Asinh
-  href: api/McNeight.MathM.html#McNeight_MathM_Asinh_
-  commentId: Overload:McNeight.MathM.Asinh
-  isSpec: "True"
-  fullName: McNeight.MathM.Asinh
-  nameWithType: MathM.Asinh
 - uid: McNeight.MathM.Atan(System.Decimal)
-  name: Atan(Decimal)
+  name: Atan(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Atan_System_Decimal_
   commentId: M:McNeight.MathM.Atan(System.Decimal)
-  fullName: McNeight.MathM.Atan(System.Decimal)
-  nameWithType: MathM.Atan(Decimal)
+  name.vb: Atan(Decimal)
+  fullName: McNeight.MathM.Atan(decimal)
+  fullName.vb: McNeight.MathM.Atan(Decimal)
+  nameWithType: MathM.Atan(decimal)
+  nameWithType.vb: MathM.Atan(Decimal)
 - uid: McNeight.MathM.Atan*
   name: Atan
   href: api/McNeight.MathM.html#McNeight_MathM_Atan_
@@ -91,51 +77,31 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Atan
   nameWithType: MathM.Atan
-- uid: McNeight.MathM.Atan2(System.Decimal,System.Decimal)
-  name: Atan2(Decimal, Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_Atan2_System_Decimal_System_Decimal_
-  commentId: M:McNeight.MathM.Atan2(System.Decimal,System.Decimal)
-  fullName: McNeight.MathM.Atan2(System.Decimal, System.Decimal)
-  nameWithType: MathM.Atan2(Decimal, Decimal)
-- uid: McNeight.MathM.Atan2*
-  name: Atan2
-  href: api/McNeight.MathM.html#McNeight_MathM_Atan2_
-  commentId: Overload:McNeight.MathM.Atan2
+- uid: McNeight.MathM.Beta(System.Decimal,System.Decimal)
+  name: Beta(decimal, decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Beta_System_Decimal_System_Decimal_
+  commentId: M:McNeight.MathM.Beta(System.Decimal,System.Decimal)
+  name.vb: Beta(Decimal, Decimal)
+  fullName: McNeight.MathM.Beta(decimal, decimal)
+  fullName.vb: McNeight.MathM.Beta(Decimal, Decimal)
+  nameWithType: MathM.Beta(decimal, decimal)
+  nameWithType.vb: MathM.Beta(Decimal, Decimal)
+- uid: McNeight.MathM.Beta*
+  name: Beta
+  href: api/McNeight.MathM.html#McNeight_MathM_Beta_
+  commentId: Overload:McNeight.MathM.Beta
   isSpec: "True"
-  fullName: McNeight.MathM.Atan2
-  nameWithType: MathM.Atan2
-- uid: McNeight.MathM.Atanh(System.Decimal)
-  name: Atanh(Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_Atanh_System_Decimal_
-  commentId: M:McNeight.MathM.Atanh(System.Decimal)
-  fullName: McNeight.MathM.Atanh(System.Decimal)
-  nameWithType: MathM.Atanh(Decimal)
-- uid: McNeight.MathM.Atanh*
-  name: Atanh
-  href: api/McNeight.MathM.html#McNeight_MathM_Atanh_
-  commentId: Overload:McNeight.MathM.Atanh
-  isSpec: "True"
-  fullName: McNeight.MathM.Atanh
-  nameWithType: MathM.Atanh
-- uid: McNeight.MathM.Cbrt(System.Decimal)
-  name: Cbrt(Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_Cbrt_System_Decimal_
-  commentId: M:McNeight.MathM.Cbrt(System.Decimal)
-  fullName: McNeight.MathM.Cbrt(System.Decimal)
-  nameWithType: MathM.Cbrt(Decimal)
-- uid: McNeight.MathM.Cbrt*
-  name: Cbrt
-  href: api/McNeight.MathM.html#McNeight_MathM_Cbrt_
-  commentId: Overload:McNeight.MathM.Cbrt
-  isSpec: "True"
-  fullName: McNeight.MathM.Cbrt
-  nameWithType: MathM.Cbrt
+  fullName: McNeight.MathM.Beta
+  nameWithType: MathM.Beta
 - uid: McNeight.MathM.Ceiling(System.Decimal)
-  name: Ceiling(Decimal)
+  name: Ceiling(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Ceiling_System_Decimal_
   commentId: M:McNeight.MathM.Ceiling(System.Decimal)
-  fullName: McNeight.MathM.Ceiling(System.Decimal)
-  nameWithType: MathM.Ceiling(Decimal)
+  name.vb: Ceiling(Decimal)
+  fullName: McNeight.MathM.Ceiling(decimal)
+  fullName.vb: McNeight.MathM.Ceiling(Decimal)
+  nameWithType: MathM.Ceiling(decimal)
+  nameWithType.vb: MathM.Ceiling(Decimal)
 - uid: McNeight.MathM.Ceiling*
   name: Ceiling
   href: api/McNeight.MathM.html#McNeight_MathM_Ceiling_
@@ -143,12 +109,47 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Ceiling
   nameWithType: MathM.Ceiling
+- uid: McNeight.MathM.Clamp(System.Decimal,System.Decimal,System.Decimal)
+  name: Clamp(decimal, decimal, decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Clamp_System_Decimal_System_Decimal_System_Decimal_
+  commentId: M:McNeight.MathM.Clamp(System.Decimal,System.Decimal,System.Decimal)
+  name.vb: Clamp(Decimal, Decimal, Decimal)
+  fullName: McNeight.MathM.Clamp(decimal, decimal, decimal)
+  fullName.vb: McNeight.MathM.Clamp(Decimal, Decimal, Decimal)
+  nameWithType: MathM.Clamp(decimal, decimal, decimal)
+  nameWithType.vb: MathM.Clamp(Decimal, Decimal, Decimal)
+- uid: McNeight.MathM.Clamp*
+  name: Clamp
+  href: api/McNeight.MathM.html#McNeight_MathM_Clamp_
+  commentId: Overload:McNeight.MathM.Clamp
+  isSpec: "True"
+  fullName: McNeight.MathM.Clamp
+  nameWithType: MathM.Clamp
+- uid: McNeight.MathM.CopySign(System.Decimal,System.Decimal)
+  name: CopySign(decimal, decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_CopySign_System_Decimal_System_Decimal_
+  commentId: M:McNeight.MathM.CopySign(System.Decimal,System.Decimal)
+  name.vb: CopySign(Decimal, Decimal)
+  fullName: McNeight.MathM.CopySign(decimal, decimal)
+  fullName.vb: McNeight.MathM.CopySign(Decimal, Decimal)
+  nameWithType: MathM.CopySign(decimal, decimal)
+  nameWithType.vb: MathM.CopySign(Decimal, Decimal)
+- uid: McNeight.MathM.CopySign*
+  name: CopySign
+  href: api/McNeight.MathM.html#McNeight_MathM_CopySign_
+  commentId: Overload:McNeight.MathM.CopySign
+  isSpec: "True"
+  fullName: McNeight.MathM.CopySign
+  nameWithType: MathM.CopySign
 - uid: McNeight.MathM.Cos(System.Decimal)
-  name: Cos(Decimal)
+  name: Cos(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Cos_System_Decimal_
   commentId: M:McNeight.MathM.Cos(System.Decimal)
-  fullName: McNeight.MathM.Cos(System.Decimal)
-  nameWithType: MathM.Cos(Decimal)
+  name.vb: Cos(Decimal)
+  fullName: McNeight.MathM.Cos(decimal)
+  fullName.vb: McNeight.MathM.Cos(Decimal)
+  nameWithType: MathM.Cos(decimal)
+  nameWithType.vb: MathM.Cos(Decimal)
 - uid: McNeight.MathM.Cos*
   name: Cos
   href: api/McNeight.MathM.html#McNeight_MathM_Cos_
@@ -156,31 +157,53 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Cos
   nameWithType: MathM.Cos
-- uid: McNeight.MathM.Cosh(System.Decimal)
-  name: Cosh(Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_Cosh_System_Decimal_
-  commentId: M:McNeight.MathM.Cosh(System.Decimal)
-  fullName: McNeight.MathM.Cosh(System.Decimal)
-  nameWithType: MathM.Cosh(Decimal)
-- uid: McNeight.MathM.Cosh*
-  name: Cosh
-  href: api/McNeight.MathM.html#McNeight_MathM_Cosh_
-  commentId: Overload:McNeight.MathM.Cosh
-  isSpec: "True"
-  fullName: McNeight.MathM.Cosh
-  nameWithType: MathM.Cosh
 - uid: McNeight.MathM.E
   name: E
   href: api/McNeight.MathM.html#McNeight_MathM_E
   commentId: F:McNeight.MathM.E
   fullName: McNeight.MathM.E
   nameWithType: MathM.E
+- uid: McNeight.MathM.Erf(System.Decimal)
+  name: Erf(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Erf_System_Decimal_
+  commentId: M:McNeight.MathM.Erf(System.Decimal)
+  name.vb: Erf(Decimal)
+  fullName: McNeight.MathM.Erf(decimal)
+  fullName.vb: McNeight.MathM.Erf(Decimal)
+  nameWithType: MathM.Erf(decimal)
+  nameWithType.vb: MathM.Erf(Decimal)
+- uid: McNeight.MathM.Erf*
+  name: Erf
+  href: api/McNeight.MathM.html#McNeight_MathM_Erf_
+  commentId: Overload:McNeight.MathM.Erf
+  isSpec: "True"
+  fullName: McNeight.MathM.Erf
+  nameWithType: MathM.Erf
+- uid: McNeight.MathM.Erfc(System.Decimal)
+  name: Erfc(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Erfc_System_Decimal_
+  commentId: M:McNeight.MathM.Erfc(System.Decimal)
+  name.vb: Erfc(Decimal)
+  fullName: McNeight.MathM.Erfc(decimal)
+  fullName.vb: McNeight.MathM.Erfc(Decimal)
+  nameWithType: MathM.Erfc(decimal)
+  nameWithType.vb: MathM.Erfc(Decimal)
+- uid: McNeight.MathM.Erfc*
+  name: Erfc
+  href: api/McNeight.MathM.html#McNeight_MathM_Erfc_
+  commentId: Overload:McNeight.MathM.Erfc
+  isSpec: "True"
+  fullName: McNeight.MathM.Erfc
+  nameWithType: MathM.Erfc
 - uid: McNeight.MathM.Exp(System.Decimal)
-  name: Exp(Decimal)
+  name: Exp(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Exp_System_Decimal_
   commentId: M:McNeight.MathM.Exp(System.Decimal)
-  fullName: McNeight.MathM.Exp(System.Decimal)
-  nameWithType: MathM.Exp(Decimal)
+  name.vb: Exp(Decimal)
+  fullName: McNeight.MathM.Exp(decimal)
+  fullName.vb: McNeight.MathM.Exp(Decimal)
+  nameWithType: MathM.Exp(decimal)
+  nameWithType.vb: MathM.Exp(Decimal)
 - uid: McNeight.MathM.Exp*
   name: Exp
   href: api/McNeight.MathM.html#McNeight_MathM_Exp_
@@ -188,12 +211,31 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Exp
   nameWithType: MathM.Exp
+- uid: McNeight.MathM.Factorial(System.Int32)
+  name: Factorial(int)
+  href: api/McNeight.MathM.html#McNeight_MathM_Factorial_System_Int32_
+  commentId: M:McNeight.MathM.Factorial(System.Int32)
+  name.vb: Factorial(Integer)
+  fullName: McNeight.MathM.Factorial(int)
+  fullName.vb: McNeight.MathM.Factorial(Integer)
+  nameWithType: MathM.Factorial(int)
+  nameWithType.vb: MathM.Factorial(Integer)
+- uid: McNeight.MathM.Factorial*
+  name: Factorial
+  href: api/McNeight.MathM.html#McNeight_MathM_Factorial_
+  commentId: Overload:McNeight.MathM.Factorial
+  isSpec: "True"
+  fullName: McNeight.MathM.Factorial
+  nameWithType: MathM.Factorial
 - uid: McNeight.MathM.Floor(System.Decimal)
-  name: Floor(Decimal)
+  name: Floor(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Floor_System_Decimal_
   commentId: M:McNeight.MathM.Floor(System.Decimal)
-  fullName: McNeight.MathM.Floor(System.Decimal)
-  nameWithType: MathM.Floor(Decimal)
+  name.vb: Floor(Decimal)
+  fullName: McNeight.MathM.Floor(decimal)
+  fullName.vb: McNeight.MathM.Floor(Decimal)
+  nameWithType: MathM.Floor(decimal)
+  nameWithType.vb: MathM.Floor(Decimal)
 - uid: McNeight.MathM.Floor*
   name: Floor
   href: api/McNeight.MathM.html#McNeight_MathM_Floor_
@@ -201,37 +243,127 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Floor
   nameWithType: MathM.Floor
-- uid: McNeight.MathM.IEEERemainder(System.Decimal,System.Decimal)
-  name: IEEERemainder(Decimal, Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_IEEERemainder_System_Decimal_System_Decimal_
-  commentId: M:McNeight.MathM.IEEERemainder(System.Decimal,System.Decimal)
-  fullName: McNeight.MathM.IEEERemainder(System.Decimal, System.Decimal)
-  nameWithType: MathM.IEEERemainder(Decimal, Decimal)
-- uid: McNeight.MathM.IEEERemainder*
-  name: IEEERemainder
-  href: api/McNeight.MathM.html#McNeight_MathM_IEEERemainder_
-  commentId: Overload:McNeight.MathM.IEEERemainder
+- uid: McNeight.MathM.FractionalPart(System.Decimal)
+  name: FractionalPart(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_FractionalPart_System_Decimal_
+  commentId: M:McNeight.MathM.FractionalPart(System.Decimal)
+  name.vb: FractionalPart(Decimal)
+  fullName: McNeight.MathM.FractionalPart(decimal)
+  fullName.vb: McNeight.MathM.FractionalPart(Decimal)
+  nameWithType: MathM.FractionalPart(decimal)
+  nameWithType.vb: MathM.FractionalPart(Decimal)
+- uid: McNeight.MathM.FractionalPart*
+  name: FractionalPart
+  href: api/McNeight.MathM.html#McNeight_MathM_FractionalPart_
+  commentId: Overload:McNeight.MathM.FractionalPart
   isSpec: "True"
-  fullName: McNeight.MathM.IEEERemainder
-  nameWithType: MathM.IEEERemainder
-- uid: McNeight.MathM.Log(System.Nullable{System.Decimal})
-  name: Log(Nullable<Decimal>)
-  href: api/McNeight.MathM.html#McNeight_MathM_Log_System_Nullable_System_Decimal__
-  commentId: M:McNeight.MathM.Log(System.Nullable{System.Decimal})
-  name.vb: Log(Nullable(Of Decimal))
-  fullName: McNeight.MathM.Log(System.Nullable<System.Decimal>)
-  fullName.vb: McNeight.MathM.Log(System.Nullable(Of System.Decimal))
-  nameWithType: MathM.Log(Nullable<Decimal>)
-  nameWithType.vb: MathM.Log(Nullable(Of Decimal))
-- uid: McNeight.MathM.Log(System.Nullable{System.Decimal},System.Nullable{System.Decimal})
-  name: Log(Nullable<Decimal>, Nullable<Decimal>)
-  href: api/McNeight.MathM.html#McNeight_MathM_Log_System_Nullable_System_Decimal__System_Nullable_System_Decimal__
-  commentId: M:McNeight.MathM.Log(System.Nullable{System.Decimal},System.Nullable{System.Decimal})
-  name.vb: Log(Nullable(Of Decimal), Nullable(Of Decimal))
-  fullName: McNeight.MathM.Log(System.Nullable<System.Decimal>, System.Nullable<System.Decimal>)
-  fullName.vb: McNeight.MathM.Log(System.Nullable(Of System.Decimal), System.Nullable(Of System.Decimal))
-  nameWithType: MathM.Log(Nullable<Decimal>, Nullable<Decimal>)
-  nameWithType.vb: MathM.Log(Nullable(Of Decimal), Nullable(Of Decimal))
+  fullName: McNeight.MathM.FractionalPart
+  nameWithType: MathM.FractionalPart
+- uid: McNeight.MathM.Gamma(System.Decimal)
+  name: Gamma(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Gamma_System_Decimal_
+  commentId: M:McNeight.MathM.Gamma(System.Decimal)
+  name.vb: Gamma(Decimal)
+  fullName: McNeight.MathM.Gamma(decimal)
+  fullName.vb: McNeight.MathM.Gamma(Decimal)
+  nameWithType: MathM.Gamma(decimal)
+  nameWithType.vb: MathM.Gamma(Decimal)
+- uid: McNeight.MathM.Gamma*
+  name: Gamma
+  href: api/McNeight.MathM.html#McNeight_MathM_Gamma_
+  commentId: Overload:McNeight.MathM.Gamma
+  isSpec: "True"
+  fullName: McNeight.MathM.Gamma
+  nameWithType: MathM.Gamma
+- uid: McNeight.MathM.HasFractional(System.Decimal)
+  name: HasFractional(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_HasFractional_System_Decimal_
+  commentId: M:McNeight.MathM.HasFractional(System.Decimal)
+  name.vb: HasFractional(Decimal)
+  fullName: McNeight.MathM.HasFractional(decimal)
+  fullName.vb: McNeight.MathM.HasFractional(Decimal)
+  nameWithType: MathM.HasFractional(decimal)
+  nameWithType.vb: MathM.HasFractional(Decimal)
+- uid: McNeight.MathM.HasFractional*
+  name: HasFractional
+  href: api/McNeight.MathM.html#McNeight_MathM_HasFractional_
+  commentId: Overload:McNeight.MathM.HasFractional
+  isSpec: "True"
+  fullName: McNeight.MathM.HasFractional
+  nameWithType: MathM.HasFractional
+- uid: McNeight.MathM.Hypot(System.Decimal,System.Decimal)
+  name: Hypot(decimal, decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Hypot_System_Decimal_System_Decimal_
+  commentId: M:McNeight.MathM.Hypot(System.Decimal,System.Decimal)
+  name.vb: Hypot(Decimal, Decimal)
+  fullName: McNeight.MathM.Hypot(decimal, decimal)
+  fullName.vb: McNeight.MathM.Hypot(Decimal, Decimal)
+  nameWithType: MathM.Hypot(decimal, decimal)
+  nameWithType.vb: MathM.Hypot(Decimal, Decimal)
+- uid: McNeight.MathM.Hypot*
+  name: Hypot
+  href: api/McNeight.MathM.html#McNeight_MathM_Hypot_
+  commentId: Overload:McNeight.MathM.Hypot
+  isSpec: "True"
+  fullName: McNeight.MathM.Hypot
+  nameWithType: MathM.Hypot
+- uid: McNeight.MathM.IntegerPart(System.Decimal)
+  name: IntegerPart(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_IntegerPart_System_Decimal_
+  commentId: M:McNeight.MathM.IntegerPart(System.Decimal)
+  name.vb: IntegerPart(Decimal)
+  fullName: McNeight.MathM.IntegerPart(decimal)
+  fullName.vb: McNeight.MathM.IntegerPart(Decimal)
+  nameWithType: MathM.IntegerPart(decimal)
+  nameWithType.vb: MathM.IntegerPart(Decimal)
+- uid: McNeight.MathM.IntegerPart*
+  name: IntegerPart
+  href: api/McNeight.MathM.html#McNeight_MathM_IntegerPart_
+  commentId: Overload:McNeight.MathM.IntegerPart
+  isSpec: "True"
+  fullName: McNeight.MathM.IntegerPart
+  nameWithType: MathM.IntegerPart
+- uid: McNeight.MathM.IsFinite(System.Decimal)
+  name: IsFinite(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_IsFinite_System_Decimal_
+  commentId: M:McNeight.MathM.IsFinite(System.Decimal)
+  name.vb: IsFinite(Decimal)
+  fullName: McNeight.MathM.IsFinite(decimal)
+  fullName.vb: McNeight.MathM.IsFinite(Decimal)
+  nameWithType: MathM.IsFinite(decimal)
+  nameWithType.vb: MathM.IsFinite(Decimal)
+- uid: McNeight.MathM.IsFinite*
+  name: IsFinite
+  href: api/McNeight.MathM.html#McNeight_MathM_IsFinite_
+  commentId: Overload:McNeight.MathM.IsFinite
+  isSpec: "True"
+  fullName: McNeight.MathM.IsFinite
+  nameWithType: MathM.IsFinite
+- uid: McNeight.MathM.Ln(System.Decimal)
+  name: Ln(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Ln_System_Decimal_
+  commentId: M:McNeight.MathM.Ln(System.Decimal)
+  name.vb: Ln(Decimal)
+  fullName: McNeight.MathM.Ln(decimal)
+  fullName.vb: McNeight.MathM.Ln(Decimal)
+  nameWithType: MathM.Ln(decimal)
+  nameWithType.vb: MathM.Ln(Decimal)
+- uid: McNeight.MathM.Ln*
+  name: Ln
+  href: api/McNeight.MathM.html#McNeight_MathM_Ln_
+  commentId: Overload:McNeight.MathM.Ln
+  isSpec: "True"
+  fullName: McNeight.MathM.Ln
+  nameWithType: MathM.Ln
+- uid: McNeight.MathM.Log(System.Decimal,System.Decimal)
+  name: Log(decimal, decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Log_System_Decimal_System_Decimal_
+  commentId: M:McNeight.MathM.Log(System.Decimal,System.Decimal)
+  name.vb: Log(Decimal, Decimal)
+  fullName: McNeight.MathM.Log(decimal, decimal)
+  fullName.vb: McNeight.MathM.Log(Decimal, Decimal)
+  nameWithType: MathM.Log(decimal, decimal)
+  nameWithType.vb: MathM.Log(Decimal, Decimal)
 - uid: McNeight.MathM.Log*
   name: Log
   href: api/McNeight.MathM.html#McNeight_MathM_Log_
@@ -239,15 +371,15 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Log
   nameWithType: MathM.Log
-- uid: McNeight.MathM.Log10(System.Nullable{System.Decimal})
-  name: Log10(Nullable<Decimal>)
-  href: api/McNeight.MathM.html#McNeight_MathM_Log10_System_Nullable_System_Decimal__
-  commentId: M:McNeight.MathM.Log10(System.Nullable{System.Decimal})
-  name.vb: Log10(Nullable(Of Decimal))
-  fullName: McNeight.MathM.Log10(System.Nullable<System.Decimal>)
-  fullName.vb: McNeight.MathM.Log10(System.Nullable(Of System.Decimal))
-  nameWithType: MathM.Log10(Nullable<Decimal>)
-  nameWithType.vb: MathM.Log10(Nullable(Of Decimal))
+- uid: McNeight.MathM.Log10(System.Decimal)
+  name: Log10(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Log10_System_Decimal_
+  commentId: M:McNeight.MathM.Log10(System.Decimal)
+  name.vb: Log10(Decimal)
+  fullName: McNeight.MathM.Log10(decimal)
+  fullName.vb: McNeight.MathM.Log10(Decimal)
+  nameWithType: MathM.Log10(decimal)
+  nameWithType.vb: MathM.Log10(Decimal)
 - uid: McNeight.MathM.Log10*
   name: Log10
   href: api/McNeight.MathM.html#McNeight_MathM_Log10_
@@ -255,12 +387,47 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Log10
   nameWithType: MathM.Log10
+- uid: McNeight.MathM.LogBeta(System.Decimal,System.Decimal)
+  name: LogBeta(decimal, decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_LogBeta_System_Decimal_System_Decimal_
+  commentId: M:McNeight.MathM.LogBeta(System.Decimal,System.Decimal)
+  name.vb: LogBeta(Decimal, Decimal)
+  fullName: McNeight.MathM.LogBeta(decimal, decimal)
+  fullName.vb: McNeight.MathM.LogBeta(Decimal, Decimal)
+  nameWithType: MathM.LogBeta(decimal, decimal)
+  nameWithType.vb: MathM.LogBeta(Decimal, Decimal)
+- uid: McNeight.MathM.LogBeta*
+  name: LogBeta
+  href: api/McNeight.MathM.html#McNeight_MathM_LogBeta_
+  commentId: Overload:McNeight.MathM.LogBeta
+  isSpec: "True"
+  fullName: McNeight.MathM.LogBeta
+  nameWithType: MathM.LogBeta
+- uid: McNeight.MathM.LogGamma(System.Decimal)
+  name: LogGamma(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_LogGamma_System_Decimal_
+  commentId: M:McNeight.MathM.LogGamma(System.Decimal)
+  name.vb: LogGamma(Decimal)
+  fullName: McNeight.MathM.LogGamma(decimal)
+  fullName.vb: McNeight.MathM.LogGamma(Decimal)
+  nameWithType: MathM.LogGamma(decimal)
+  nameWithType.vb: MathM.LogGamma(Decimal)
+- uid: McNeight.MathM.LogGamma*
+  name: LogGamma
+  href: api/McNeight.MathM.html#McNeight_MathM_LogGamma_
+  commentId: Overload:McNeight.MathM.LogGamma
+  isSpec: "True"
+  fullName: McNeight.MathM.LogGamma
+  nameWithType: MathM.LogGamma
 - uid: McNeight.MathM.Max(System.Decimal,System.Decimal)
-  name: Max(Decimal, Decimal)
+  name: Max(decimal, decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Max_System_Decimal_System_Decimal_
   commentId: M:McNeight.MathM.Max(System.Decimal,System.Decimal)
-  fullName: McNeight.MathM.Max(System.Decimal, System.Decimal)
-  nameWithType: MathM.Max(Decimal, Decimal)
+  name.vb: Max(Decimal, Decimal)
+  fullName: McNeight.MathM.Max(decimal, decimal)
+  fullName.vb: McNeight.MathM.Max(Decimal, Decimal)
+  nameWithType: MathM.Max(decimal, decimal)
+  nameWithType.vb: MathM.Max(Decimal, Decimal)
 - uid: McNeight.MathM.Max*
   name: Max
   href: api/McNeight.MathM.html#McNeight_MathM_Max_
@@ -269,11 +436,14 @@ references:
   fullName: McNeight.MathM.Max
   nameWithType: MathM.Max
 - uid: McNeight.MathM.Min(System.Decimal,System.Decimal)
-  name: Min(Decimal, Decimal)
+  name: Min(decimal, decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Min_System_Decimal_System_Decimal_
   commentId: M:McNeight.MathM.Min(System.Decimal,System.Decimal)
-  fullName: McNeight.MathM.Min(System.Decimal, System.Decimal)
-  nameWithType: MathM.Min(Decimal, Decimal)
+  name.vb: Min(Decimal, Decimal)
+  fullName: McNeight.MathM.Min(decimal, decimal)
+  fullName.vb: McNeight.MathM.Min(Decimal, Decimal)
+  nameWithType: MathM.Min(decimal, decimal)
+  nameWithType.vb: MathM.Min(Decimal, Decimal)
 - uid: McNeight.MathM.Min*
   name: Min
   href: api/McNeight.MathM.html#McNeight_MathM_Min_
@@ -288,11 +458,23 @@ references:
   fullName: McNeight.MathM.PI
   nameWithType: MathM.PI
 - uid: McNeight.MathM.Pow(System.Decimal,System.Decimal)
-  name: Pow(Decimal, Decimal)
+  name: Pow(decimal, decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Pow_System_Decimal_System_Decimal_
   commentId: M:McNeight.MathM.Pow(System.Decimal,System.Decimal)
-  fullName: McNeight.MathM.Pow(System.Decimal, System.Decimal)
-  nameWithType: MathM.Pow(Decimal, Decimal)
+  name.vb: Pow(Decimal, Decimal)
+  fullName: McNeight.MathM.Pow(decimal, decimal)
+  fullName.vb: McNeight.MathM.Pow(Decimal, Decimal)
+  nameWithType: MathM.Pow(decimal, decimal)
+  nameWithType.vb: MathM.Pow(Decimal, Decimal)
+- uid: McNeight.MathM.Pow(System.Decimal,System.Int32)
+  name: Pow(decimal, int)
+  href: api/McNeight.MathM.html#McNeight_MathM_Pow_System_Decimal_System_Int32_
+  commentId: M:McNeight.MathM.Pow(System.Decimal,System.Int32)
+  name.vb: Pow(Decimal, Integer)
+  fullName: McNeight.MathM.Pow(decimal, int)
+  fullName.vb: McNeight.MathM.Pow(Decimal, Integer)
+  nameWithType: MathM.Pow(decimal, int)
+  nameWithType.vb: MathM.Pow(Decimal, Integer)
 - uid: McNeight.MathM.Pow*
   name: Pow
   href: api/McNeight.MathM.html#McNeight_MathM_Pow_
@@ -300,30 +482,65 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Pow
   nameWithType: MathM.Pow
+- uid: McNeight.MathM.Reciprocal(System.Decimal)
+  name: Reciprocal(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_Reciprocal_System_Decimal_
+  commentId: M:McNeight.MathM.Reciprocal(System.Decimal)
+  name.vb: Reciprocal(Decimal)
+  fullName: McNeight.MathM.Reciprocal(decimal)
+  fullName.vb: McNeight.MathM.Reciprocal(Decimal)
+  nameWithType: MathM.Reciprocal(decimal)
+  nameWithType.vb: MathM.Reciprocal(Decimal)
+- uid: McNeight.MathM.Reciprocal*
+  name: Reciprocal
+  href: api/McNeight.MathM.html#McNeight_MathM_Reciprocal_
+  commentId: Overload:McNeight.MathM.Reciprocal
+  isSpec: "True"
+  fullName: McNeight.MathM.Reciprocal
+  nameWithType: MathM.Reciprocal
+- uid: McNeight.MathM.ReciprocalLn(System.Decimal)
+  name: ReciprocalLn(decimal)
+  href: api/McNeight.MathM.html#McNeight_MathM_ReciprocalLn_System_Decimal_
+  commentId: M:McNeight.MathM.ReciprocalLn(System.Decimal)
+  name.vb: ReciprocalLn(Decimal)
+  fullName: McNeight.MathM.ReciprocalLn(decimal)
+  fullName.vb: McNeight.MathM.ReciprocalLn(Decimal)
+  nameWithType: MathM.ReciprocalLn(decimal)
+  nameWithType.vb: MathM.ReciprocalLn(Decimal)
+- uid: McNeight.MathM.ReciprocalLn*
+  name: ReciprocalLn
+  href: api/McNeight.MathM.html#McNeight_MathM_ReciprocalLn_
+  commentId: Overload:McNeight.MathM.ReciprocalLn
+  isSpec: "True"
+  fullName: McNeight.MathM.ReciprocalLn
+  nameWithType: MathM.ReciprocalLn
 - uid: McNeight.MathM.Round(System.Decimal)
-  name: Round(Decimal)
+  name: Round(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Round_System_Decimal_
   commentId: M:McNeight.MathM.Round(System.Decimal)
-  fullName: McNeight.MathM.Round(System.Decimal)
-  nameWithType: MathM.Round(Decimal)
+  name.vb: Round(Decimal)
+  fullName: McNeight.MathM.Round(decimal)
+  fullName.vb: McNeight.MathM.Round(Decimal)
+  nameWithType: MathM.Round(decimal)
+  nameWithType.vb: MathM.Round(Decimal)
 - uid: McNeight.MathM.Round(System.Decimal,System.Int32)
-  name: Round(Decimal, Int32)
+  name: Round(decimal, int)
   href: api/McNeight.MathM.html#McNeight_MathM_Round_System_Decimal_System_Int32_
   commentId: M:McNeight.MathM.Round(System.Decimal,System.Int32)
-  fullName: McNeight.MathM.Round(System.Decimal, System.Int32)
-  nameWithType: MathM.Round(Decimal, Int32)
+  name.vb: Round(Decimal, Integer)
+  fullName: McNeight.MathM.Round(decimal, int)
+  fullName.vb: McNeight.MathM.Round(Decimal, Integer)
+  nameWithType: MathM.Round(decimal, int)
+  nameWithType.vb: MathM.Round(Decimal, Integer)
 - uid: McNeight.MathM.Round(System.Decimal,System.Int32,System.MidpointRounding)
-  name: Round(Decimal, Int32, MidpointRounding)
+  name: Round(decimal, int, MidpointRounding)
   href: api/McNeight.MathM.html#McNeight_MathM_Round_System_Decimal_System_Int32_System_MidpointRounding_
   commentId: M:McNeight.MathM.Round(System.Decimal,System.Int32,System.MidpointRounding)
-  fullName: McNeight.MathM.Round(System.Decimal, System.Int32, System.MidpointRounding)
-  nameWithType: MathM.Round(Decimal, Int32, MidpointRounding)
-- uid: McNeight.MathM.Round(System.Decimal,System.MidpointRounding)
-  name: Round(Decimal, MidpointRounding)
-  href: api/McNeight.MathM.html#McNeight_MathM_Round_System_Decimal_System_MidpointRounding_
-  commentId: M:McNeight.MathM.Round(System.Decimal,System.MidpointRounding)
-  fullName: McNeight.MathM.Round(System.Decimal, System.MidpointRounding)
-  nameWithType: MathM.Round(Decimal, MidpointRounding)
+  name.vb: Round(Decimal, Integer, MidpointRounding)
+  fullName: McNeight.MathM.Round(decimal, int, System.MidpointRounding)
+  fullName.vb: McNeight.MathM.Round(Decimal, Integer, System.MidpointRounding)
+  nameWithType: MathM.Round(decimal, int, MidpointRounding)
+  nameWithType.vb: MathM.Round(Decimal, Integer, MidpointRounding)
 - uid: McNeight.MathM.Round*
   name: Round
   href: api/McNeight.MathM.html#McNeight_MathM_Round_
@@ -331,12 +548,79 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Round
   nameWithType: MathM.Round
+- uid: McNeight.MathM.RoundAwayFromZero(System.Decimal,System.Int32)
+  name: RoundAwayFromZero(decimal, int)
+  href: api/McNeight.MathM.html#McNeight_MathM_RoundAwayFromZero_System_Decimal_System_Int32_
+  commentId: M:McNeight.MathM.RoundAwayFromZero(System.Decimal,System.Int32)
+  name.vb: RoundAwayFromZero(Decimal, Integer)
+  fullName: McNeight.MathM.RoundAwayFromZero(decimal, int)
+  fullName.vb: McNeight.MathM.RoundAwayFromZero(Decimal, Integer)
+  nameWithType: MathM.RoundAwayFromZero(decimal, int)
+  nameWithType.vb: MathM.RoundAwayFromZero(Decimal, Integer)
+- uid: McNeight.MathM.RoundAwayFromZero*
+  name: RoundAwayFromZero
+  href: api/McNeight.MathM.html#McNeight_MathM_RoundAwayFromZero_
+  commentId: Overload:McNeight.MathM.RoundAwayFromZero
+  isSpec: "True"
+  fullName: McNeight.MathM.RoundAwayFromZero
+  nameWithType: MathM.RoundAwayFromZero
+- uid: McNeight.MathM.RoundToSignificantDigits(System.Decimal,System.Int32)
+  name: RoundToSignificantDigits(decimal, int)
+  href: api/McNeight.MathM.html#McNeight_MathM_RoundToSignificantDigits_System_Decimal_System_Int32_
+  commentId: M:McNeight.MathM.RoundToSignificantDigits(System.Decimal,System.Int32)
+  name.vb: RoundToSignificantDigits(Decimal, Integer)
+  fullName: McNeight.MathM.RoundToSignificantDigits(decimal, int)
+  fullName.vb: McNeight.MathM.RoundToSignificantDigits(Decimal, Integer)
+  nameWithType: MathM.RoundToSignificantDigits(decimal, int)
+  nameWithType.vb: MathM.RoundToSignificantDigits(Decimal, Integer)
+- uid: McNeight.MathM.RoundToSignificantDigits*
+  name: RoundToSignificantDigits
+  href: api/McNeight.MathM.html#McNeight_MathM_RoundToSignificantDigits_
+  commentId: Overload:McNeight.MathM.RoundToSignificantDigits
+  isSpec: "True"
+  fullName: McNeight.MathM.RoundToSignificantDigits
+  nameWithType: MathM.RoundToSignificantDigits
+- uid: McNeight.MathM.RoundTowardZero(System.Decimal,System.Int32)
+  name: RoundTowardZero(decimal, int)
+  href: api/McNeight.MathM.html#McNeight_MathM_RoundTowardZero_System_Decimal_System_Int32_
+  commentId: M:McNeight.MathM.RoundTowardZero(System.Decimal,System.Int32)
+  name.vb: RoundTowardZero(Decimal, Integer)
+  fullName: McNeight.MathM.RoundTowardZero(decimal, int)
+  fullName.vb: McNeight.MathM.RoundTowardZero(Decimal, Integer)
+  nameWithType: MathM.RoundTowardZero(decimal, int)
+  nameWithType.vb: MathM.RoundTowardZero(Decimal, Integer)
+- uid: McNeight.MathM.RoundTowardZero*
+  name: RoundTowardZero
+  href: api/McNeight.MathM.html#McNeight_MathM_RoundTowardZero_
+  commentId: Overload:McNeight.MathM.RoundTowardZero
+  isSpec: "True"
+  fullName: McNeight.MathM.RoundTowardZero
+  nameWithType: MathM.RoundTowardZero
+- uid: McNeight.MathM.SetScale(System.Decimal,System.Int32)
+  name: SetScale(decimal, int)
+  href: api/McNeight.MathM.html#McNeight_MathM_SetScale_System_Decimal_System_Int32_
+  commentId: M:McNeight.MathM.SetScale(System.Decimal,System.Int32)
+  name.vb: SetScale(Decimal, Integer)
+  fullName: McNeight.MathM.SetScale(decimal, int)
+  fullName.vb: McNeight.MathM.SetScale(Decimal, Integer)
+  nameWithType: MathM.SetScale(decimal, int)
+  nameWithType.vb: MathM.SetScale(Decimal, Integer)
+- uid: McNeight.MathM.SetScale*
+  name: SetScale
+  href: api/McNeight.MathM.html#McNeight_MathM_SetScale_
+  commentId: Overload:McNeight.MathM.SetScale
+  isSpec: "True"
+  fullName: McNeight.MathM.SetScale
+  nameWithType: MathM.SetScale
 - uid: McNeight.MathM.Sign(System.Decimal)
-  name: Sign(Decimal)
+  name: Sign(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Sign_System_Decimal_
   commentId: M:McNeight.MathM.Sign(System.Decimal)
-  fullName: McNeight.MathM.Sign(System.Decimal)
-  nameWithType: MathM.Sign(Decimal)
+  name.vb: Sign(Decimal)
+  fullName: McNeight.MathM.Sign(decimal)
+  fullName.vb: McNeight.MathM.Sign(Decimal)
+  nameWithType: MathM.Sign(decimal)
+  nameWithType.vb: MathM.Sign(Decimal)
 - uid: McNeight.MathM.Sign*
   name: Sign
   href: api/McNeight.MathM.html#McNeight_MathM_Sign_
@@ -345,11 +629,14 @@ references:
   fullName: McNeight.MathM.Sign
   nameWithType: MathM.Sign
 - uid: McNeight.MathM.Sin(System.Decimal)
-  name: Sin(Decimal)
+  name: Sin(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Sin_System_Decimal_
   commentId: M:McNeight.MathM.Sin(System.Decimal)
-  fullName: McNeight.MathM.Sin(System.Decimal)
-  nameWithType: MathM.Sin(Decimal)
+  name.vb: Sin(Decimal)
+  fullName: McNeight.MathM.Sin(decimal)
+  fullName.vb: McNeight.MathM.Sin(Decimal)
+  nameWithType: MathM.Sin(decimal)
+  nameWithType.vb: MathM.Sin(Decimal)
 - uid: McNeight.MathM.Sin*
   name: Sin
   href: api/McNeight.MathM.html#McNeight_MathM_Sin_
@@ -357,25 +644,15 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Sin
   nameWithType: MathM.Sin
-- uid: McNeight.MathM.Sinh(System.Decimal)
-  name: Sinh(Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_Sinh_System_Decimal_
-  commentId: M:McNeight.MathM.Sinh(System.Decimal)
-  fullName: McNeight.MathM.Sinh(System.Decimal)
-  nameWithType: MathM.Sinh(Decimal)
-- uid: McNeight.MathM.Sinh*
-  name: Sinh
-  href: api/McNeight.MathM.html#McNeight_MathM_Sinh_
-  commentId: Overload:McNeight.MathM.Sinh
-  isSpec: "True"
-  fullName: McNeight.MathM.Sinh
-  nameWithType: MathM.Sinh
 - uid: McNeight.MathM.Sqrt(System.Decimal)
-  name: Sqrt(Decimal)
+  name: Sqrt(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Sqrt_System_Decimal_
   commentId: M:McNeight.MathM.Sqrt(System.Decimal)
-  fullName: McNeight.MathM.Sqrt(System.Decimal)
-  nameWithType: MathM.Sqrt(Decimal)
+  name.vb: Sqrt(Decimal)
+  fullName: McNeight.MathM.Sqrt(decimal)
+  fullName.vb: McNeight.MathM.Sqrt(Decimal)
+  nameWithType: MathM.Sqrt(decimal)
+  nameWithType.vb: MathM.Sqrt(Decimal)
 - uid: McNeight.MathM.Sqrt*
   name: Sqrt
   href: api/McNeight.MathM.html#McNeight_MathM_Sqrt_
@@ -384,11 +661,14 @@ references:
   fullName: McNeight.MathM.Sqrt
   nameWithType: MathM.Sqrt
 - uid: McNeight.MathM.Tan(System.Decimal)
-  name: Tan(Decimal)
+  name: Tan(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Tan_System_Decimal_
   commentId: M:McNeight.MathM.Tan(System.Decimal)
-  fullName: McNeight.MathM.Tan(System.Decimal)
-  nameWithType: MathM.Tan(Decimal)
+  name.vb: Tan(Decimal)
+  fullName: McNeight.MathM.Tan(decimal)
+  fullName.vb: McNeight.MathM.Tan(Decimal)
+  nameWithType: MathM.Tan(decimal)
+  nameWithType.vb: MathM.Tan(Decimal)
 - uid: McNeight.MathM.Tan*
   name: Tan
   href: api/McNeight.MathM.html#McNeight_MathM_Tan_
@@ -396,31 +676,21 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Tan
   nameWithType: MathM.Tan
-- uid: McNeight.MathM.Tanh(System.Decimal)
-  name: Tanh(Decimal)
-  href: api/McNeight.MathM.html#McNeight_MathM_Tanh_System_Decimal_
-  commentId: M:McNeight.MathM.Tanh(System.Decimal)
-  fullName: McNeight.MathM.Tanh(System.Decimal)
-  nameWithType: MathM.Tanh(Decimal)
-- uid: McNeight.MathM.Tanh*
-  name: Tanh
-  href: api/McNeight.MathM.html#McNeight_MathM_Tanh_
-  commentId: Overload:McNeight.MathM.Tanh
-  isSpec: "True"
-  fullName: McNeight.MathM.Tanh
-  nameWithType: MathM.Tanh
-- uid: McNeight.MathM.TAU
-  name: TAU
-  href: api/McNeight.MathM.html#McNeight_MathM_TAU
-  commentId: F:McNeight.MathM.TAU
-  fullName: McNeight.MathM.TAU
-  nameWithType: MathM.TAU
+- uid: McNeight.MathM.Tau
+  name: Tau
+  href: api/McNeight.MathM.html#McNeight_MathM_Tau
+  commentId: F:McNeight.MathM.Tau
+  fullName: McNeight.MathM.Tau
+  nameWithType: MathM.Tau
 - uid: McNeight.MathM.Truncate(System.Decimal)
-  name: Truncate(Decimal)
+  name: Truncate(decimal)
   href: api/McNeight.MathM.html#McNeight_MathM_Truncate_System_Decimal_
   commentId: M:McNeight.MathM.Truncate(System.Decimal)
-  fullName: McNeight.MathM.Truncate(System.Decimal)
-  nameWithType: MathM.Truncate(Decimal)
+  name.vb: Truncate(Decimal)
+  fullName: McNeight.MathM.Truncate(decimal)
+  fullName.vb: McNeight.MathM.Truncate(Decimal)
+  nameWithType: MathM.Truncate(decimal)
+  nameWithType.vb: MathM.Truncate(Decimal)
 - uid: McNeight.MathM.Truncate*
   name: Truncate
   href: api/McNeight.MathM.html#McNeight_MathM_Truncate_
@@ -428,3 +698,9 @@ references:
   isSpec: "True"
   fullName: McNeight.MathM.Truncate
   nameWithType: MathM.Truncate
+- uid: McNeight.MathM.TwoPi
+  name: TwoPi
+  href: api/McNeight.MathM.html#McNeight_MathM_TwoPi
+  commentId: F:McNeight.MathM.TwoPi
+  fullName: McNeight.MathM.TwoPi
+  nameWithType: MathM.TwoPi

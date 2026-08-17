@@ -1,42 +1,51 @@
 {
-  "homepages": [],
-  "source_base_path": "D:/dev/b/Satellite-build/MathM-github/docfx",
+  "source_base_path": "C:/repos/_SatTrack/MathM-main/docfx",
   "xrefmap": "xrefmap.yml",
   "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/McNeight.MathM.yml",
       "output": {
         ".html": {
-          "relative_path": "api/McNeight.MathM.html",
-          "hash": "6iybgdxNLikC4af79TqxaA=="
+          "relative_path": "api/McNeight.MathM.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "McNeight.MathM",
+      "Summary": "<p sourcefile=\"api/McNeight.MathM.yml\" sourcestartlinenumber=\"1\">Advanced mathematical functions for System.Decimal.\nIncludes gamma function, factorial, and other special functions.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/McNeight.yml",
       "output": {
         ".html": {
-          "relative_path": "api/McNeight.html",
-          "hash": "yvNZPkTa/UhJ5FzJVb45oA=="
+          "relative_path": "api/McNeight.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "McNeight",
+      "Summary": null
     },
     {
       "type": "Conceptual",
       "source_relative_path": "api/index.md",
       "output": {
         ".html": {
-          "relative_path": "api/index.html",
-          "hash": "ZXi4lNGd2Vqbrogf51cKyg=="
+          "relative_path": "api/index.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -44,11 +53,12 @@
       "source_relative_path": "api/toc.yml",
       "output": {
         ".html": {
-          "relative_path": "api/toc.html",
-          "hash": "tPOzVofholxbfrxybUFafw=="
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -56,11 +66,9 @@
       "source_relative_path": "articles/Decimal.md",
       "output": {
         ".html": {
-          "relative_path": "articles/Decimal.html",
-          "hash": "rQwF7BS8G20WZDZwckjqGg=="
+          "relative_path": "articles/Decimal.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -68,11 +76,9 @@
       "source_relative_path": "articles/MathF.md",
       "output": {
         ".html": {
-          "relative_path": "articles/MathF.html",
-          "hash": "nZMqKP0Xrk0w1vs5HkyDcg=="
+          "relative_path": "articles/MathF.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -80,11 +86,9 @@
       "source_relative_path": "articles/corefx.MathF.md",
       "output": {
         ".html": {
-          "relative_path": "articles/corefx.MathF.html",
-          "hash": "ntuEIEsIxK4XS9IIYKr03A=="
+          "relative_path": "articles/corefx.MathF.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -92,11 +96,9 @@
       "source_relative_path": "articles/credits.md",
       "output": {
         ".html": {
-          "relative_path": "articles/credits.html",
-          "hash": "o6jR0zsJr0cvI4ce8iznrA=="
+          "relative_path": "articles/credits.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -104,11 +106,9 @@
       "source_relative_path": "articles/intro.md",
       "output": {
         ".html": {
-          "relative_path": "articles/intro.html",
-          "hash": "NahDnzhVKRjKTd99P6Vssw=="
+          "relative_path": "articles/intro.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -116,11 +116,12 @@
       "source_relative_path": "articles/toc.yml",
       "output": {
         ".html": {
-          "relative_path": "articles/toc.html",
-          "hash": "RRrR3IFq5LxFf0UpfX+9ZQ=="
+          "relative_path": "articles/toc.html"
+        },
+        ".json": {
+          "relative_path": "articles/toc.json"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -128,11 +129,9 @@
       "source_relative_path": "index.md",
       "output": {
         ".html": {
-          "relative_path": "index.html",
-          "hash": "txgMQYTdx0ncJjHWHgWSvQ=="
+          "relative_path": "index.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -140,58 +139,15 @@
       "source_relative_path": "toc.yml",
       "output": {
         ".html": {
-          "relative_path": "toc.html",
-          "hash": "geeMVlWT/hEMAt+PCi9Hzw=="
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
         }
       },
-      "is_incremental": false,
       "version": ""
     }
   ],
-  "incremental_info": [
-    {
-      "status": {
-        "can_incremental": false,
-        "details": "Disable incremental build by force rebuild option.",
-        "incrementalPhase": "build",
-        "total_file_count": 0,
-        "skipped_file_count": 0,
-        "full_build_reason_code": "ForceRebuild"
-      },
-      "processors": {
-        "TocDocumentProcessor": {
-          "can_incremental": false,
-          "details": "Processor TocDocumentProcessor cannot support incremental build because the processor doesn't implement ISupportIncrementalDocumentProcessor interface.",
-          "incrementalPhase": "build",
-          "total_file_count": 0,
-          "skipped_file_count": 0
-        },
-        "ManagedReferenceDocumentProcessor": {
-          "can_incremental": false,
-          "incrementalPhase": "build",
-          "total_file_count": 2,
-          "skipped_file_count": 0
-        },
-        "ConceptualDocumentProcessor": {
-          "can_incremental": false,
-          "incrementalPhase": "build",
-          "total_file_count": 7,
-          "skipped_file_count": 0
-        }
-      }
-    },
-    {
-      "status": {
-        "can_incremental": false,
-        "details": "Cannot support incremental post processing, the reason is: it's disabled.",
-        "incrementalPhase": "postProcessing",
-        "total_file_count": 0,
-        "skipped_file_count": 0
-      },
-      "processors": {}
-    }
-  ],
-  "version_info": {},
   "groups": [
     {
       "xrefmap": "xrefmap.yml"

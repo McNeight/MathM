@@ -1,0 +1,160 @@
+trigger:
+  branches:
+    include:
+      - main
+
+pr:
+  branches:
+    include:
+      - main
+
+variables:
+  BuildConfiguration: Release
+  DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+  DOTNET_SKIP_FIRST_TIME_EXPERIENCE: '1'
+  NUGET_XMLDOC_MODE: skip
+
+stages:
+  - stage: Build
+    displayName: Build
+    jobs:
+      - job: ModernTargets
+        displayName: Build modern targets on Ubuntu
+        pool:
+          vmImage: ubuntu-latest
+        steps:
+          - checkout: self
+
+          - task: UseDotNet@2
+            displayName: Install .NET 8 SDK
+            inputs:
+              packageType: sdk
+              version: 8.0.x
+
+          - task: UseDotNet@2
+            displayName: Install .NET 11 SDK
+            inputs:
+              packageType: sdk
+              version: 11.0.x
+              includePreviewVersions: true
+
+          - script: |
+              set -e
+              for target in netstandard2.0 net8.0 net11.0; do
+                dotnet restore src/MathM/MathM.csproj --property:TargetFrameworks=$target
+                dotnet build src/MathM/MathM.csproj --configuration $(BuildConfiguration) --no-restore --property:GeneratePackageOnBuild=false --property:TargetFrameworks=$target
+              done
+            displayName: Restore and build modern library targets
+
+      - job: LegacyTargets
+        displayName: Build legacy targets on Windows
+        pool:
+          vmImage: windows-latest
+        steps:
+          - checkout: self
+
+          - task: UseDotNet@2
+            displayName: Install .NET 8 SDK
+            inputs:
+              packageType: sdk
+              version: 8.0.x
+
+          - powershell: |
+              foreach ($target in @('net20', 'net35', 'net40', 'net45')) {
+                dotnet restore src\MathM\MathM.csproj "-p:TargetFrameworks=$target"
+                if ($LASTEXITCODE -ne 0) {
+                  exit $LASTEXITCODE
+                }
+
+                dotnet build src\MathM\MathM.csproj --configuration $(BuildConfiguration) --no-restore -p:GeneratePackageOnBuild=false "-p:TargetFrameworks=$target"
+                if ($LASTEXITCODE -ne 0) {
+                  exit $LASTEXITCODE
+                }
+              }
+            displayName: Restore and build legacy library targets
+
+  - stage: Test
+    displayName: Test
+    dependsOn: Build
+    jobs:
+      - job: ModernTests
+        displayName: Run modern xUnit tests on Ubuntu
+        pool:
+          vmImage: ubuntu-latest
+        steps:
+          - checkout: self
+
+          - task: UseDotNet@2
+            displayName: Install .NET 8 SDK
+            inputs:
+              packageType: sdk
+              version: 8.0.x
+
+          - task: UseDotNet@2
+            displayName: Install .NET 11 SDK
+            inputs:
+              packageType: sdk
+              version: 11.0.x
+              includePreviewVersions: true
+
+          - script: |
+              set -e
+              dotnet restore src/MathM.Tests/MathM.Tests.csproj --property:TargetFrameworks=netstandard2.0
+              dotnet build src/MathM.Tests/MathM.Tests.csproj --configuration $(BuildConfiguration) --no-restore --property:TargetFrameworks=netstandard2.0
+
+              dotnet restore src/MathM.Tests/MathM.Tests.csproj --property:TargetFrameworks=net8.0
+              dotnet build src/MathM.Tests/MathM.Tests.csproj --configuration $(BuildConfiguration) --no-restore --property:TargetFrameworks=net8.0
+              dotnet test src/MathM.Tests/MathM.Tests.csproj --configuration $(BuildConfiguration) --framework net8.0 --no-build --no-restore --property:TargetFrameworks=net8.0 --logger "trx;LogFileName=mathm.net8.trx" --results-directory "$(Agent.TempDirectory)/TestResults/net8"
+
+              dotnet restore src/MathM.Tests/MathM.Tests.csproj --property:TargetFrameworks=net11.0
+              dotnet build src/MathM.Tests/MathM.Tests.csproj --configuration $(BuildConfiguration) --no-restore --property:TargetFrameworks=net11.0
+              dotnet test src/MathM.Tests/MathM.Tests.csproj --configuration $(BuildConfiguration) --framework net11.0 --no-build --no-restore --property:TargetFrameworks=net11.0 --logger "trx;LogFileName=mathm.net11.trx" --results-directory "$(Agent.TempDirectory)/TestResults/net11"
+            displayName: Compile test targets and run .NET 8 and .NET 11 tests
+
+          - task: PublishTestResults@2
+            displayName: Publish modern test results
+            condition: succeededOrFailed()
+            inputs:
+              testResultsFormat: VSTest
+              testResultsFiles: '**/*.trx'
+              searchFolder: '$(Agent.TempDirectory)/TestResults'
+              failTaskOnFailedTests: true
+
+      - job: LegacyTests
+        displayName: Run .NET Framework xUnit tests on Windows
+        pool:
+          vmImage: windows-latest
+        steps:
+          - checkout: self
+
+          - task: UseDotNet@2
+            displayName: Install .NET 8 SDK
+            inputs:
+              packageType: sdk
+              version: 8.0.x
+
+          - powershell: |
+              dotnet restore src\MathM.Tests\MathM.Tests.csproj -p:TargetFrameworks=net45
+              if ($LASTEXITCODE -ne 0) {
+                exit $LASTEXITCODE
+              }
+
+              dotnet build src\MathM.Tests\MathM.Tests.csproj --configuration $(BuildConfiguration) --no-restore -p:TargetFrameworks=net45
+              if ($LASTEXITCODE -ne 0) {
+                exit $LASTEXITCODE
+              }
+
+              dotnet test src\MathM.Tests\MathM.Tests.csproj --configuration $(BuildConfiguration) --framework net45 --no-build --no-restore -p:TargetFrameworks=net45 --logger "trx;LogFileName=mathm.net45.trx" --results-directory "$(Agent.TempDirectory)\TestResults\net45"
+              if ($LASTEXITCODE -ne 0) {
+                exit $LASTEXITCODE
+              }
+            displayName: Restore, build, and test .NET Framework 4.5
+
+          - task: PublishTestResults@2
+            displayName: Publish legacy test results
+            condition: succeededOrFailed()
+            inputs:
+              testResultsFormat: VSTest
+              testResultsFiles: '**/*.trx'
+              searchFolder: '$(Agent.TempDirectory)\TestResults'
+              failTaskOnFailedTests: true

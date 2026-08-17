@@ -1,0 +1,57 @@
+version: 2.0.{build}
+
+image: Visual Studio 2022
+
+configuration: Release
+
+skip_tags: true
+
+build: off
+test: off
+
+environment:
+  DOTNET_CLI_TELEMETRY_OPTOUT: 1
+  DOTNET_SKIP_FIRST_TIME_EXPERIENCE: 1
+  NUGET_XMLDOC_MODE: skip
+
+init:
+  - ps: $ErrorActionPreference = 'Stop'
+  - ps: git config --global core.autocrlf true
+
+install:
+  - ps: dotnet --info
+
+build_script:
+  - ps: |
+      foreach ($target in @('net20', 'net35', 'net40', 'net45')) {
+        dotnet restore "src\MathM\MathM.csproj" "-p:TargetFrameworks=$target"
+        if ($LASTEXITCODE -ne 0) {
+          exit $LASTEXITCODE
+        }
+
+        dotnet build "src\MathM\MathM.csproj" --configuration Release --no-restore -p:GeneratePackageOnBuild=false "-p:TargetFrameworks=$target"
+        if ($LASTEXITCODE -ne 0) {
+          exit $LASTEXITCODE
+        }
+      }
+
+test_script:
+  - ps: |
+      dotnet restore "src\MathM.Tests\MathM.Tests.csproj" -p:TargetFrameworks=net45
+      if ($LASTEXITCODE -ne 0) {
+        exit $LASTEXITCODE
+      }
+
+      dotnet build "src\MathM.Tests\MathM.Tests.csproj" --configuration Release --no-restore -p:TargetFrameworks=net45
+      if ($LASTEXITCODE -ne 0) {
+        exit $LASTEXITCODE
+      }
+
+      dotnet test "src\MathM.Tests\MathM.Tests.csproj" --configuration Release --framework net45 --no-build --no-restore -p:TargetFrameworks=net45 --logger "trx;LogFileName=mathm.net45.trx" --results-directory "$env:APPVEYOR_BUILD_FOLDER\TestResults"
+      if ($LASTEXITCODE -ne 0) {
+        exit $LASTEXITCODE
+      }
+
+artifacts:
+  - path: TestResults\*.trx
+    name: test-results
